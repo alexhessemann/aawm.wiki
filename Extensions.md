@@ -37,6 +37,7 @@
 
 ## Not supported
   * [Extended Visual Information Extension](https://www.x.org/releases/X11R7.7/doc/xextproto/evi.html)
+  * Distributed Multihead X
 
 ## Options
 
