@@ -59,9 +59,9 @@
 |  54 | FreePixmap   | xcb_free_pixmap[_checked]   | XFreePixmap | |
 |  55 | CreateGC     | xcb_create_gc[_aux][_checked] | XCreateGC, XCreateBitmapFromData, XCreatePixmapFromData, XOpenDisplay, XReadBitmapFile | |
 |  56 | ChangeGC | xcb_change_gc[_aux][_checked] | XChangeGC, XSetArcMode, XSetBackground, XSetClipMask, XSetClipOrigin, XSetFillRule, XSetFillStyle, XSetFont, XSetForeground, XSetFunction, XSetGraphicsExposures, XSetLineAttributes, XSetPlaneMask, XSetState, XSetStipple, XSetSubwindowMode, XSetTile, XSetTSOrigin | |
-|  57 | CopyGC            | xcb_copy_gc[_checked]             | XCopyGC            | |
-|  58 | SetDashes         | xcb_set_dashes[_checked]          | XSetDashes         | |
-|  59 | SetClipRectangles | xcb_set_clip_rectangles[_checked] | XSetClipRectangles | |
+|  57 | CopyGC            | xcb_copy_gc[_checked]             | XCopyGC                         | |
+|  58 | SetDashes         | xcb_set_dashes[_checked]          | XSetDashes                      | |
+|  59 | SetClipRectangles | xcb_set_clip_rectangles[_checked] | XSetClipRectangles              | |
 |  60 | FreeGC | xcb_free_gc[_checked] | XFreeGC, XCreateBitmapFromData, XCreatePixmapFromData, XReadBitmapFile | |
 |  61 | ClearArea         | xcb_clear_area[_checked]          | XClearArea, XClearWindow        | |
 |  62 | CopyArea          | xcb_copy_area[_checked]           | XCopyArea                       | |
@@ -100,29 +100,29 @@
 |  95 | FreeCursor             | xcb_free_cursor[_checked]                | XFreeCursor                           | |
 |  96 | RecolorCursor          | xcb_recolor_cursor[_checked]             | XRecolorCursor                        | |
 |  97 | QueryBestSize | xcb_query_best_size[_unchecked] | XQueryBestCursor, XQueryBestSize, XQueryBestStipple, XQueryBestTile | |
-|  98 | QueryExtension        | xcb_query_extension[_unchecked] | XInitExtension, XQueryExtension | |
-|  99 | ListExtensions        | xcb_list_extensions[_unchecked] | XListExtensions                 | |
-| 100 | ChangeKeyboardMapping | | XChangeKeyboardMapping | |
-| 101 | GetKeyboardMapping    | | XGetKeyboardMapping    | |
-| 102 | ChangeKeyboardControl | | XAutoRepeatOff, XAutoRepeatOn, XChangeKeyboardControl | |
-| 103 | GetKeyboardControl    | | XGetKeyboardControl | |
-| 104 | Bell | | XBell | |
-| 105 | ChangePointerControl | | XChangePointerControl | |
-| 106 | GetPointerControl    | | XGetPointerControl    | |
-| 107 | SetScreenSaver | | XGetScreenSaver, XSetScreenSaver | |
-| 108 | GetScreenSaver
-| 109 | ChangeHosts | | XAddHost, XAddHosts, XRemoveHost, XRemoveHosts | |
-| 110 | ListHosts   | | XListHosts | |
-| 111 | SetAccessControl | | XDisableAccessControl, XEnableAccessControl, XSetAccessControl | |
-| 112 | SetCloseDownMode | | XSetCloseDownMode | |
-| 113 | KillClient | | XKillClient | |
-| 114 | RotateProperties | | XRotateBuffers, XRotateWindowProperties | |
-| 115 | ForceScreenSaver | | XActivateScreenSaver, XForceScreenSaver, XResetScreenSaver | |
-| 116 | SetPointerMapping  | | XSetPointerMapping  | |
-| 117 | GetPointerMapping  | | XGetPointerMapping  | |
-| 118 | SetModifierMapping | | XSetModifierMapping | |
-| 119 | GetModifierMapping | | XGetModifierMapping | |
-| 127 | NoOperation        | | XNoOp               | |
+|  98 | QueryExtension        | xcb_query_extension[_unchecked]      | XInitExtension, XQueryExtension | |
+|  99 | ListExtensions        | xcb_list_extensions[_unchecked]      | XListExtensions                 | |
+| 100 | ChangeKeyboardMapping | xcb_change_keyboard_mapping[checked] | XChangeKeyboardMapping          | |
+| 101 | GetKeyboardMapping    | xcb_get_keyboard_mapping[_unchecked] | XGetKeyboardMapping             | |
+| 102 | ChangeKeyboardControl | xcb_change_keyboard_control[_aux][_checked] | XAutoRepeatOff, XAutoRepeatOn, XChangeKeyboardControl | |
+| 103 | GetKeyboardControl   | xcb_get_keyboard_control[_unchecked] | XGetKeyboardControl                                        | |
+| 104 | Bell                 | xcb_bell[_checked]                   | XBell                                                      | |
+| 105 | ChangePointerControl | xcb_change_pointer_control[_checked] | XChangePointerControl                                      | |
+| 106 | GetPointerControl    | xcb_get_pointer_control[_unchecked]  | XGetPointerControl                                         | |
+| 107 | SetScreenSaver       | xcb_set_screen_saver[_checked]       | XGetScreenSaver, XSetScreenSaver                           | |
+| 108 | GetScreenSaver       | xcb_get_screen_saver[_unchecked]     |                                                            | |
+| 109 | ChangeHosts          | xcb_change_hosts[_checked]           | XAddHost, XAddHosts, XRemoveHost, XRemoveHosts             | |
+| 110 | ListHosts            | xcb_list_hosts[_unchecked]           | XListHosts                                                 | |
+| 111 | SetAccessControl     | xcb_set_access_control[_checked] | XDisableAccessControl, XEnableAccessControl, XSetAccessControl | |
+| 112 | SetCloseDownMode     | xcb_set_close_down_mode[_checked]    | XSetCloseDownMode                                          | |
+| 113 | KillClient           | xcb_kill_client[_checked]            | XKillClient                                                | |
+| 114 | RotateProperties     | xcb_rotate_properties[_checked]      | XRotateBuffers, XRotateWindowProperties                    | |
+| 115 | ForceScreenSaver     | xcb_force_screen_saver[_checked]     | XActivateScreenSaver, XForceScreenSaver, XResetScreenSaver | |
+| 116 | SetPointerMapping    | xcb_set_pointer_mapping[_unchecked]  | XSetPointerMapping                                         | |
+| 117 | GetPointerMapping    | xcb_get_pointer_mapping[_unchecked]  | XGetPointerMapping                                         | |
+| 118 | SetModifierMapping   | xcb_set_modifier_mapping[_unchecked] | XSetModifierMapping                                        | |
+| 119 | GetModifierMapping   | xcb_get_modifier_mapping[_unchecked] | XGetModifierMapping                                        | |
+| 127 | NoOperation          | xcb_no_operation[_checked]           | XNoOp                                                      | |
 
 # References
 * [X Window System Protocol](https://www.x.org/releases/X11R7.5/doc/x11proto/proto.pdf)
