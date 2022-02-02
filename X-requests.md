@@ -3,30 +3,30 @@
 |  #  | X request | XCB call | Xlib call(s) | Remarks |
 |-----|-----------|----------|--------------|---------|
 |  /  | (Connection) |
-|  1  | CreateWindow
+|  1  | CreateWindow | | XCreateSimpleWindow, XCreateWindow | |
 |  2  | ChangeWindowAttributes | | XChangeWindowAttributes, XDefineCursor, XSelectInput, XSetWindowBackground, XSetWindowBackgroundPixmap, XSetWindowBorder, XSetWindowBorderPixmap, XSetWindowColormap, XUndefineCursor | |
 |  3  | GetWindowAttributes
-|  4  | DestroyWindow
-|  5  | DestroySubwindows
+|  4  | DestroyWindow     | | XDestroyWindow     | |
+|  5  | DestroySubwindows | | XDestroySubwindows | |
 |  6  | ChangeSaveSet | | XAddToSaveSet, XChangeSaveSet, XRemoveFromSaveSet | |
 |  7  | ReparentWindow
 |  8  | MapWindow
 |  9  | MapSubwindows
 |  10 | UnmapWindow
 |  11 | UnmapSubwindows
-|  12 | ConfigureWindow
+|  12 | ConfigureWindow | | XConfigureWindow, XLowerWindow, XMapRaised, XMoveResizeWindow, XMoveWindow, XRaiseWindow, XReconfigureWMWindow, XResizeWindow, XRestackWindows, XSetWindowBorderWidth | |
 |  13 | CirculateWindow | | XCirculateSubwindowsDown, XCirculateSubwindowsUp, XCirculateSubwindows | |
 |  14 | GetGeometry
 |  15 | QueryTree
 |  16 | InternAtom
 |  17 | GetAtomName
 |  18 | ChangeProperty | | XChangeProperty, XSetClassHint, XSetCommand, XSetIconName, XSetIconSizes, XSetNormalHints, XSetRGBColormaps, XSetSizeHints, XSetStandardProperties, XSetTextProperty, XSetTransientForHint, XSetWMClientMachine, XSetWMColormapWindows, XSetWMHints, XSetWMIconName, XSetWMName, XSetWMNormalHints, XSetWMProperties, XSetWMProtocols, XSetWMSizeHints, XSetZoomHints, XStoreBuffer, XStoreBytes, XStoreName | |
-|  19 | DeleteProperty
+|  19 | DeleteProperty | | XDeleteProperty | |
 |  20 | GetProperty
 |  21 | ListProperties
 |  22 | SetSelectionOwner
 |  23 | GetSelectionOwner
-|  24 | ConvertSelection
+|  24 | ConvertSelection | | XConvertSelection | |
 |  25 | SendEvent
 |  26 | GrabPointer
 |  27 | UngrabPointer
@@ -48,30 +48,30 @@
 |  43 | GetInputFocus
 |  44 | QueryKeymap
 |  45 | OpenFont
-|  46 | CloseFont
+|  46 | CloseFont | | XFreeFont, XUnloadFont | |
 |  47 | QueryFont
 |  48 | QueryTextExtents
 |  49 | ListFonts
 |  50 | ListFontsWithInfo
 |  51 | SetFontPath
 |  52 | GetFontPath
-|  53 | CreatePixmap
+|  53 | CreatePixmap | | XCreatePixmap, XCreateBitmapFromData, XCreatePixmapFromData, XReadBitmapFile | |
 |  54 | FreePixmap
-|  55 | CreateGC
+|  55 | CreateGC | | XCreateGC, XCreateBitmapFromData, XCreatePixmapFromData, XOpenDisplay, XReadBitmapFile | |
 |  56 | ChangeGC | | XChangeGC, XSetArcMode, XSetBackground, XSetClipMask, XSetClipOrigin, XSetFillRule, XSetFillStyle, XSetFont, XSetForeground, XSetFunction, XSetGraphicsExposures, XSetLineAttributes, XSetPlaneMask, XSetState, XSetStipple, XSetSubwindowMode, XSetTile, XSetTSOrigin |
-|  57 | CopyGC
+|  57 | CopyGC | | XCopyGC | |
 |  58 | SetDashes
 |  59 | SetClipRectangles
 |  60 | FreeGC
-|  61 | ClearArea
-|  62 | CopyArea
-|  63 | CopyPlane
+|  61 | ClearArea | | XClearArea, XClearWindow | |
+|  62 | CopyArea  | | XCopyArea                | |
+|  63 | CopyPlane | | XCopyPlane               | |
 |  64 | PolyPoint
 |  65 | PolyLine
 |  66 | PolySegment
 |  67 | PolyRectangle
 |  68 | PolyArc
-|  69 | FillPoly
+|  69 | FillPoly | | XFillPolygon | |
 |  70 | PolyFillRectangle
 |  71 | PolyFillArc
 |  72 | PutImage
@@ -80,9 +80,9 @@
 |  75 | PolyText16
 |  76 | ImageText8
 |  77 | ImageText16
-|  78 | CreateColormap
+|  78 | CreateColormap | | XCreateColormap | |
 |  79 | FreeColormap
-|  80 | CopyColormapAndFree
+|  80 | CopyColormapAndFree | | XCopyColormapAndFree | |
 |  81 | InstallColormap
 |  82 | UninstallColormap
 |  83 | ListInstalledColormaps
@@ -95,8 +95,8 @@
 |  90 | StoreNamedColor
 |  91 | QueryColors
 |  92 | LookupColor
-|  93 | CreateCursor
-|  94 | CreateGlyphCursor
+|  93 | CreateCursor      | | XCreatePixmapCursor                   | |
+|  94 | CreateGlyphCursor | | XCreateFontCursor, XCreateGlyphCursor | |
 |  95 | FreeCursor
 |  96 | RecolorCursor
 |  97 | QueryBestSize
