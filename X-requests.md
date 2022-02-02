@@ -127,3 +127,4 @@
 # References
 * [X Window System Protocol](https://www.x.org/releases/X11R7.5/doc/x11proto/proto.pdf)
 * [Xlib - C Language X Interface](https://www.x.org/releases/X11R7.6/doc/libX11/specs/libX11/libX11.pdf)
+* [xcb/xproto.h](https://xcb.freedesktop.org/manual/xproto_8h_source.html)
