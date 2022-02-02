@@ -4,23 +4,23 @@
 |-----|-----------|----------|--------------|---------|
 |  /  | (Connection) |
 |  1  | CreateWindow
-|  2  | ChangeWindowAttributes
+|  2  | ChangeWindowAttributes | | XChangeWindowAttributes, XDefineCursor, XSelectInput, XSetWindowBackground, XSetWindowBackgroundPixmap, XSetWindowBorder, XSetWindowBorderPixmap, XSetWindowColormap, XUndefineCursor | |
 |  3  | GetWindowAttributes
 |  4  | DestroyWindow
 |  5  | DestroySubwindows
-|  6  | ChangeSaveSet
+|  6  | ChangeSaveSet | | XAddToSaveSet, XChangeSaveSet, XRemoveFromSaveSet | |
 |  7  | ReparentWindow
 |  8  | MapWindow
 |  9  | MapSubwindows
 |  10 | UnmapWindow
 |  11 | UnmapSubwindows
 |  12 | ConfigureWindow
-|  13 | CirculateWindow
+|  13 | CirculateWindow | | XCirculateSubwindowsDown, XCirculateSubwindowsUp, XCirculateSubwindows | |
 |  14 | GetGeometry
 |  15 | QueryTree
 |  16 | InternAtom
 |  17 | GetAtomName
-|  18 | ChangeProperty
+|  18 | ChangeProperty | | XChangeProperty, XSetClassHint, XSetCommand, XSetIconName, XSetIconSizes, XSetNormalHints, XSetRGBColormaps, XSetSizeHints, XSetStandardProperties, XSetTextProperty, XSetTransientForHint, XSetWMClientMachine, XSetWMColormapWindows, XSetWMHints, XSetWMIconName, XSetWMName, XSetWMNormalHints, XSetWMProperties, XSetWMProtocols, XSetWMSizeHints, XSetZoomHints, XStoreBuffer, XStoreBytes, XStoreName | |
 |  19 | DeleteProperty
 |  20 | GetProperty
 |  21 | ListProperties
